@@ -1,0 +1,140 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Lemon&display=swap');
+
+:root {
+    --laranja-claro:
+}
+
+body {
+    background-color: #400781;
+    font-size: 1rem;
+    font-family: 'Montserrat';
+}
+
+header {
+    background-color: #ffffff;
+}
+
+
+section {
+    padding-bottom: 5rem;
+}
+
+
+.nav-link {
+    color: #470dbb;
+    font-weight: 600;
+}
+
+.inicio-fundo {
+    /* aula 3 */
+    background-image: url('https://capricho.abril.com.br/wp-content/uploads/2025/06/powerless.jpg?quality=85&strip=info&w=1000');
+    /* Substitua pelo caminho da sua imagem */
+    background-size: cover;
+    background-position: right;
+    border-radius: 80px;
+    width: 100%;
+    height: 606px;
+    padding: 40px;
+    margin: 0 auto;
+}
+
+/* posicionamento para a imagem à direita */
+.img-inicio {
+    position: absolute;
+    right: 0;
+    top: 18rem;
+    width: 45rem;
+    height: auto;
+}
+
+
+.esquerda-conteudo {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 1rem;
+}
+
+
+.botao-inicio {
+    background-color: var(--laranja-claro);
+    border-radius: 30px;
+    border: none;
+    width: 14em;
+    height: 3em;
+    align-content: center;
+
+}
+
+.display-4 {
+    text-shadow: -5px 5px var(--laranja-claro);
+}
+
+
+#tropicalia {
+    position: relative;
+    padding-top: 5rem;
+    margin-top: 3rem;
+    margin-bottom: 3rem;
+    background: url('') top right no-repeat,
+        url('') bottom left no-repeat;
+    background-size: 180px 180px;
+    /* Ajuste o tamanho conforme necessário */
+}
+
+#tropicalia .container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    z-index: 1;
+    /* Garante que o conteúdo fica acima das imagens do background */
+}
+
+
+h2 {
+    font-family: 'Lemon', serif;
+    font-size: 2.5em;
+    font-style: normal;
+    color: var(--laranja-claro);
+}
+
+#galeria {
+    background-color: #f0eff3;
+
+}
+
+.fundo-galeria {
+    background: url('') bottom right no-repeat;
+    background-size: 180px 180px;
+}
+
+#contato {
+    background-image: url('data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAOMAAADeCAMAAAD4tEcNAAAAP1BMVEVuAP88AIs7AIhXAMpEAJ5LAK5sAPtqAPc9AI1lAOpeANpOALQ5AIQ2AHw/AJJVAMRnAPBTAMBFAKAyAHRYAM0GPAsVAAABqUlEQVR4nO3Zy24UQQyG0a6eyZALTLi9/7NGySYxaoRABX/FnG9rL3zW3kb/tvQB/yDGHjH2iLFHb417o35mPN/06Xxs3E/bpUvb435s/L716cTYIsYeMfaIsUeMPWLsEWOPGHvE2CPGH7tbvM8TjJ9ul248zDCOpdsZn2N8Nab/F4fNNd4+LNh5rvF6OZxle/lpTDT+zVv/NEbGGmMyRsYaYzJGxhpjMkbGGmMyRsYaYzJGxhpjMkbGGmMyRsYaYzJGxhpjMkbGGmMyRsYaYzJGxhpjMkbGGmMyRsYaYzJGxhpjMkbGGmMyRsYaYzJGxhpjMkbGGmMyRsYaYzJGxhpjMkbGGmMyRsYaYzJGxhpjMkbGGmMyRsYaYzJGxhpjMkbGGmMyRsYaYzJGxhpjMkbGGmMyRsYaYzJGxhpjMkbGGmMyRsYaYzJGxhpjMsbfNo4vp/X6Otm4r9iYa1w2xpcYn/v2ce1uJhjvF+9ugvF9xtgjxh4x9oixR4w9YuwRY48Ye8TYo//ZeLp86NLl8dg4ruc+XcexceyjZduvV959jD1i7BFjj54A/AyTmKf0KWUAAAAASUVORK5CYII=');
+    background-size: cover;
+    padding: 4rem 0;
+    /* Espaçamento interno para a seção de contato */
+
+}
+
+.formulario {
+    background-color: #ffffff;
+    padding: 2rem;
+    /* Espaçamento interno dentro do formulário */
+    border-radius: 10px;
+    /* Borda arredondada para o formulário */
+    box-shadow: 0 0 10px rgba(202, 199, 199, 0.1);
+    /* Sombra suave para destacar o formulário */
+    font-weight: bold;
+}
+
+.formulario button {
+    background-color: #cfcfcf;
+    border: none;
+    font-weight: bold;
+}
+
+.form-control {
+    background-color: #F1EDEF;
+}
